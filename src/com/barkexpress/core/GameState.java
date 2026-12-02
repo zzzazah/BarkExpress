@@ -1,0 +1,18 @@
+package com.barkexpress.core;
+
+public enum GameState {
+    MENU,
+    NEW_GAME_SETUP,
+    TUTORIAL,
+    SETTINGS,
+    ORDER_MODAL,
+    OUTDOOR_DRIVING,
+    FULL_MAP,
+    INDOOR_SHOPPING,
+    PRODUCT_INSPECT,
+    DELIVERY_CONFIRM,
+    REWARDS_MODAL,
+    SHIFT_HISTORY,
+    PAUSED,
+    SHIFT_COMPLETE
+}
